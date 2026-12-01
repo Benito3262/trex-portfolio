@@ -36,11 +36,31 @@ nav{display:flex;align-items:center;gap:14px;height:68px}.brand{display:flex;ali
 footer{padding:40px 0 34px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-weight:700;color:var(--muted)}
 #modal{position:fixed;inset:0;background:rgba(15,13,35,.85);display:none;place-items:center;z-index:60;padding:18px}#modal.open{display:grid}#modal .in{background:#15132B;color:#FBFAFF;border:3px solid #000;box-shadow:8px 8px 0 #000;border-radius:24px;max-width:640px;width:100%;padding:18px;max-height:92vh;overflow:auto}#modal video{width:100%;border-radius:14px;max-height:65vh;background:#000}#modal h3{margin:12px 0 4px}#modal .btn{background:#fff;color:var(--ink);margin-top:12px}#modal .x{float:right;cursor:pointer;background:none;border:0;color:#fff;font-size:28px;line-height:1}
 #note{position:fixed;right:20px;bottom:20px;width:280px;background:var(--y);border:2.5px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:20px;transform:rotate(2deg);display:none;z-index:50}#note p{font-family:Caveat;font-size:27px;line-height:1.1;margin:0 0 12px}#note .x{position:absolute;top:4px;right:10px;border:0;background:none;font-size:22px;cursor:pointer}
-@media(max-width:980px){.collabs{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.psts{grid-template-columns:repeat(2,1fr)}.trio{grid-template-columns:1fr}.links{display:none}}
-@media(max-width:700px){.collabs{gap:14px}.collab{padding:12px;gap:10px;box-shadow:5px 5px 0 var(--ink)}.mono{width:36px;height:36px;font-size:18px}.wrap{padding:0 18px}.hero{grid-template-columns:1fr;gap:36px;padding-top:36px}.grid,.stats{grid-template-columns:1fr}.lrow{grid-template-columns:34px 1fr auto}.lrow .ld{grid-column:2/4}.lrow em{display:none}nav .btn{padding:9px 14px;font-size:13px}nav .ic{width:36px;height:36px}.brand span{display:none}section{padding-top:64px}}
+
+.pows{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-bottom:40px}
+.pow{padding:28px;background:#fff;border:3px solid var(--ink);border-radius:24px;box-shadow:8px 8px 0 var(--ink)}
+.pow h3{font-size:32px;line-height:1.1;margin:0 0 14px}
+.pow p{color:var(--muted);margin:0 0 14px}
+.pow p:last-child{margin-bottom:0}
+.pow .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.pow-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 12px}
+.pow-stats div{padding:12px 14px;background:var(--off);border:2px solid var(--ink);border-radius:14px}
+.pow-stats strong{font-family:Fraunces,Georgia,serif;font-size:28px;display:block;line-height:1}
+.pow-stats span{font-size:11px;font-weight:800;text-transform:uppercase;color:var(--muted)}
+.asof{font-size:13px;font-weight:700;color:var(--muted);margin:0}
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin:0 0 36px}
+.clips-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin:8px 0 12px}
+.clips-head h3{font-size:26px}
+.cliplist{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;border-top:2.5px solid var(--ink)}
+.cliplist a{display:grid;grid-template-columns:72px 1fr auto;gap:12px;align-items:baseline;padding:11px 6px;border-bottom:1.5px solid var(--ink);text-decoration:none;font-size:15px;transition:background .15s,padding .15s}
+.cliplist a:hover{background:#fff;padding-left:12px}
+.cliplist .d{font-weight:800;font-size:12px;color:var(--muted);white-space:nowrap}
+.cliplist em{font-style:normal;font-weight:800;font-size:13px;white-space:nowrap}
+@media(max-width:980px){.collabs{grid-template-columns:repeat(2,1fr)}.grid,.feat{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.psts{grid-template-columns:repeat(2,1fr)}.trio,.pows,.cliplist{grid-template-columns:1fr}.links{display:none}}
+@media(max-width:700px){.collabs{gap:14px}.collab{padding:12px;gap:10px;box-shadow:5px 5px 0 var(--ink)}.mono{width:36px;height:36px;font-size:18px}.wrap{padding:0 18px}.hero{grid-template-columns:1fr;gap:36px;padding-top:36px}.grid,.stats,.feat,.pow-stats{grid-template-columns:1fr}.lrow{grid-template-columns:34px 1fr auto}.lrow .ld{grid-column:2/4}.lrow em{display:none}.cliplist a{grid-template-columns:64px 1fr;gap:8px}.cliplist em{grid-column:2}nav .btn{padding:9px 14px;font-size:13px}nav .ic{width:36px;height:36px}.brand span{display:none}section{padding-top:64px}}
 </style></head><body>
 <header class="top"><nav class="wrap"><a class="brand" href="#"><img class="av" src="avatar.jpg" alt="Trex"><span>Trex</span></a>
-<div class="links"><a href="#reel">The reel</a><a href="#work">Selected work</a><a href="#numbers">Numbers</a><a href="#process">Process</a></div>
+<div class="links"><a href="#pow">Proof</a><a href="#reel">The reel</a><a href="#work">Selected work</a><a href="#numbers">Numbers</a><a href="#process">Process</a></div>
 <a class="ic" href="https://x.com/Trextxxy" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-7.2 8.2L23 22h-6.6l-5.2-6.8L5.3 22H2.2l7.7-8.8L1.9 2h6.8l4.7 6.2zM17.8 20h1.7L7.3 3.9H5.5z"/></svg></a>
 <a class="ic" href="https://t.me/Trextxxy" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2l-11 6.9-4.7-1.5c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3z"/></svg></a>
 <a class="btn solid" href="https://t.me/Trextxxy" target="_blank" rel="noopener">Work with me</a></nav></header>
@@ -48,8 +68,26 @@ footer{padding:40px 0 34px;display:flex;justify-content:space-between;align-item
 <div class="hero"><div><div class="date"><span class="dot"></span><span id="today">Open for work</span></div><h1>Welcome to Trex world.</h1><p class="lede">Got a product people should be talking about? That's where I come in. I write about what you're building so people get it fast and actually want to try it, through threads, short posts and videos that get you seen. Then I plan the growth behind it, turning that attention into signups and a community that sticks around, backed by 10K+ on X and 12K in my Telegram.</p><p class="sub" style="margin-bottom:24px">So, what are we building together?</p>
 <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn solid" href="#reel">Watch the reel</a><a class="btn" href="https://t.me/Trextxxy" target="_blank" rel="noopener">Work with me</a></div>
 <div class="who"><img class="av" src="avatar.jpg" alt=""><div><span class="sig">Trex</span><div style="font-weight:700;color:var(--muted);font-size:14px">@Trextxxy on X</div></div></div></div>
-<div class="fcard player"><video src="v/2112944849209188587.mp4" poster="v/2112944849209188587.jpg" autoplay muted loop playsinline controls preload="metadata"></video><div class="cap"><span>GMGN #GGC clip · 6.6K views</span><a href="https://x.com/Trextxxy/status/2112944849209188587" target="_blank" rel="noopener">on X ↗</a></div></div></div>
+<div class="fcard player"><video src="v/2112944849209188587.mp4" poster="v/2112944849209188587.jpg" autoplay muted loop playsinline controls preload="metadata"></video><div class="cap"><span>GMGN #GGC clip · 6,672 impressions</span><a href="https://x.com/Trextxxy/status/2112944849209188587" target="_blank" rel="noopener">on X ↗</a></div></div></div>
 <section><div class="sh"><span class="kicker">Collaborations</span><h2>Projects i've worked with.</h2><p>Content, growth, clips and campaigns.</p></div><div class="collabs">__COL__</div></section>
+
+<section id="pow"><div class="sh"><span class="kicker">Proof of work</span><h2>VOICE, and the GMGN clips.</h2><p>Two recent pieces of work you can open and check for yourself.</p></div>
+<div class="pows">
+<div class="pow"><span class="kicker">Paid partnership</span><h3>VOICE · Thinking out Loud</h3>
+<p>In November 2026 I did a paid partnership with VOICE (@voicecc) on Thinking out Loud. I took 10 of the trench takes we argue over on CT and put them on SocialCamp, so people could vote and earn CLOUT.</p>
+<p>The announcement, Thinking out Loud is Official!!, went up on 21 November. As of 1 December 2026 it had 13,601 impressions, 363 likes, 91 reposts and 139 replies.</p>
+<p>On 28 November I posted a follow-up, quoting that first post, asking people to join the same cluster of votes. As of 1 December 2026 it had 2,133 impressions, 195 likes, 32 reposts and 103 replies.</p>
+<p>VOICE later posted that Thinking out Loud with me had passed 2,400 voters.</p>
+<div class="btns"><a class="btn solid" href="https://x.com/Trextxxy/status/2124161611027902944" target="_blank" rel="noopener">Announcement on X ↗</a><a class="btn" href="https://x.com/Trextxxy/status/2126724709467468284" target="_blank" rel="noopener">Follow-up on X ↗</a><a class="btn" href="https://x.com/voicecc/status/2124155571909599434" target="_blank" rel="noopener">VOICE's post ↗</a></div></div>
+<div class="pow"><span class="kicker">Clipping</span><h3>GMGN · GGC Season 1</h3>
+<p>From 17 October to 16 November 2026 I clipped the @gmgnai GGC Season 1 streams, from the road to London through the London Finals, into 24 posts on X.</p>
+<div class="pow-stats"><div><strong>24</strong><span>clip posts</span></div><div><strong>65,492</strong><span>impressions</span></div><div><strong>7,427</strong><span>video views</span></div><div><strong>2,730</strong><span>likes</span></div><div><strong>584</strong><span>reposts</span></div><div><strong>1,199</strong><span>replies</span></div></div>
+<p class="asof">Totals as of 30 November 2026, live from X.</p></div>
+</div>
+<div class="clips-head"><h3>The four that travelled furthest</h3><span class="asof">By impressions, as of 30 November 2026</span></div>
+<div class="feat">__FEATURED__</div>
+<div class="clips-head"><h3>All 24 clips</h3><span class="asof">Each line opens the post on X</span></div>
+<div class="cliplist">__CLIPS__</div></section>
 <section id="reel"><div class="sh"><span class="kicker">The reel</span><h2>Threads, videos, campaigns.</h2><p>Tap a video to play it here. Threads open on X.</p></div>
 <div class="chips"><button class="chip" aria-pressed="true" data-f="all">All</button><button class="chip" aria-pressed="false" data-f="threads">Threads</button><button class="chip" aria-pressed="false" data-f="videos">Videos</button><button class="chip" aria-pressed="false" data-f="campaigns">Campaigns</button></div><div class="grid">__CARDS__</div></section>
 <section><div class="sh"><span class="kicker">Read me</span><h2>One article, one thread, one post.</h2><p>Long form, a how-to, and a one liner. Three ways i talk to CT.</p></div><div class="trio">
@@ -75,7 +113,7 @@ footer{padding:40px 0 34px;display:flex;justify-content:space-between;align-item
 document.getElementById('today').textContent='Open for work · Writer, clipper, growth strategist · '+new Date().toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
 const chips=document.querySelectorAll('.chip');chips.forEach(p=>p.onclick=()=>{chips.forEach(q=>q.setAttribute('aria-pressed','false'));p.setAttribute('aria-pressed','true');document.querySelectorAll('.grid .fcard').forEach(c=>c.style.display=(p.dataset.f=='all'||c.dataset.cat==p.dataset.f)?'':'none')});
 const m=document.getElementById('modal'),mb=document.getElementById('mb');const U='https://x.com/Trextxxy/status/';
-document.querySelectorAll('.grid .fcard').forEach(c=>c.onclick=()=>{const id=c.dataset.id;if(c.dataset.vid!='1'){window.open(U+id,'_blank','noopener');return}
+document.querySelectorAll('.fcard[data-id]').forEach(c=>c.onclick=()=>{const id=c.dataset.id;if(c.dataset.vid!='1'){window.open(U+id,'_blank','noopener');return}
 mb.innerHTML='<video src="v/'+id+'.mp4" poster="v/'+id+'.jpg" controls autoplay playsinline></video><h3>'+c.dataset.title+'</h3><p style="margin:0;color:#B4B0D6">'+c.dataset.cat+' · '+c.dataset.v+'</p><a class="btn" target="_blank" rel="noopener" href="'+U+id+'">Open on X ↗</a>';m.classList.add('open')});
 function close(){m.classList.remove('open');mb.innerHTML=''}m.onclick=e=>{if(e.target==m||e.target.classList.contains('x'))close()};document.onkeydown=e=>{if(e.key=='Escape')close()};
 const n=document.getElementById('note');if(!sessionStorage.n)setTimeout(()=>n.style.display='block',120000);n.querySelector('.x').onclick=()=>{n.style.display='none';sessionStorage.n=1};
