@@ -67,6 +67,7 @@ cli="".join(
 )
 
 ledger=[
+("Ridima","Growth","I just started posting for Ridima (@myridima), a payment app, on 1 December 2026. In the first two days I brought them 55 users.",X+"2127664461049737272","55 users"),
 ("VOICE","Partnership","Paid partnership with @voicecc on Thinking out Loud: 10 trench takes on SocialCamp, then a follow-up. The announcement had 13,601 impressions as of 1 December 2026.",X+"2124161611027902944","paid"),
 ("Quip","Growth","Skill based physics games on Solana. 600+ signups from X into the game.","https://quip.gg/","2+ months"),
 ("GMGN","Clipper","24 clips from the @gmgnai #GGC Season 1 streams, 17 October to 16 November 2026. 65,492 impressions, 7,427 video views, 2,730 likes, 584 reposts and 1,199 replies, as of 30 November 2026.",X+"2112944849209188587","24 clips"),
@@ -78,7 +79,7 @@ ledger=[
 ("MOSS AI","Ambassador","Launch story for the Moss Agent Marketplace.",X+"2095407280434917570","ambassador"),
 ]
 led="".join(f'<a class="lrow" href="{u}" target="_blank" rel="noopener"><span class="li">{i:02d}</span><b>{n}</b><span class="role">{r}</span><span class="ld">{d}</span><em>{m} ↗</em></a>' for i,(n,r,d,u,m) in enumerate(ledger,1))
-collabs=[("VOICE","Partnership"),("Quip","Growth"),("GMGN","Clipper"),("AgentOS","Content"),("Bitget","Campaigns"),("OKX","Campaigns"),("Xora Finance","Long form"),("CardRadar","Content"),("MOSS AI","Ambassador"),("Aeterna","Content"),("ZoneX","Video")]
+collabs=[("VOICE","Partnership"),("Quip","Growth"),("GMGN","Clipper"),("AgentOS","Content"),("Bitget","Campaigns"),("OKX","Campaigns"),("Xora Finance","Long form"),("CardRadar","Content"),("MOSS AI","Ambassador"),("Aeterna","Content"),("ZoneX","Video"),("Ridima","Growth")]
 col="".join(f'<div class="collab"><span class="mono">{n[0]}</span><div><b>{n}</b><small>{r}</small></div></div>' for n,r in collabs)
 top=[
 ("How to use Grok to find the exact Web3 gig","2106987759005052941","23.6K"),
